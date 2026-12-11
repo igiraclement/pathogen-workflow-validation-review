@@ -1,0 +1,28 @@
+field,description,values
+record_id,Our ID for the record,free text (e.g. R001)
+reviewer,Who charted the record,initials
+source_type,Where the evidence comes from,journal article | preprint | software documentation | code repository | technical report | other
+citation,Authors and year or repository name,free text
+doi_or_url,DOI for papers or URL for repositories,free text
+workflow_name,Name of the workflow or pipeline,free text
+workflow_system,Workflow manager used,Nextflow | Snakemake | Galaxy | WDL/Cromwell | CWL | scripts only | other | not reported
+pathogens,Pathogens the workflow is used for,free text (semicolon-separated)
+data_types,Sequencing data the workflow handles,WGS | amplicon | metagenomic | long-read | short-read | other (semicolon-separated)
+surveillance_use,Purpose in surveillance,outbreak detection | lineage or typing | AMR | drug resistance | transmission | other | not reported
+unit_tests,Tests for single modules or steps,yes | no | not reported
+full_pipeline_tests,End-to-end tests of the whole workflow,yes | no | not reported
+continuous_integration,Tests run automatically on code changes,yes | no | not reported
+test_data,Data used for testing,real | simulated | both | not reported
+truth_set,Known correct answer used to check outputs,yes | no | not reported
+accuracy_metrics,Measures of output accuracy,free text (e.g. sensitivity; specificity; concordance; SNP distance)
+comparison_to_other_pipelines,Outputs compared with other pipelines,yes | no | not reported
+interlab_or_proficiency,Inter-laboratory comparison or proficiency testing,yes | no | not reported
+containers,Software packaged in containers or environments,Docker | Singularity/Apptainer | Conda | none | not reported (semicolon-separated)
+versions_pinned,Software versions fixed,yes | no | not reported
+reference_data_versioned,Reference genomes and databases versioned,yes | no | not reported
+reproducibility_assessed,Reproducibility tested directly,yes | no | not reported
+reproducibility_how,How reproducibility was tested,free text (e.g. rerun on another system; same results across runs)
+portability_assessed,Workflow tested on different systems,yes | no | not reported
+code_available,Source code openly available,yes | no
+accreditation,Validation under an accreditation standard,ISO 15189 | ISO 17025 | other | none | not reported
+notes,Anything else relevant,free text
